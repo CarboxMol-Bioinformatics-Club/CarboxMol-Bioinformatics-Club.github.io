@@ -1,10 +1,10 @@
 {
   "registryVersion": "2.1.0",
-  "lastUpdated": "2026-11-29T02:26:15.310Z",
+  "lastUpdated": "2026-11-29T05:27:12.281Z",
   "approvedBy": "Süleyman Hacızadə (Klub Sədri)",
   "autoSyncEnabled": true,
-  "totalApprovedMembers": 82,
-  "totalApplications": 82,
+  "totalApprovedMembers": 81,
+  "totalApplications": 81,
   "totalPendingApplications": 1,
   "totalTeachers": 4,
   "members": [
@@ -2301,35 +2301,6 @@
       ],
       "motivation": "Biologiyaya marağım var, amma müasir bioloji tədqiqatların artıq böyük verilənlər və proqramlaşdırma ilə aparıldığını görürəm. Klubun genomika, Python/R və AlphaFold kimi alətləri praktiki şəkildə öyrətməsi məni ən çox cəlb edir. Dərslərdən kənarda real layihələr üzərində işləmək, alimlərlə seminarlarda iştirak etmək və komanda ilə birlikdə öyrənmək istəyirəm. Gözləntim bioinformatika əsaslarını möhkəm öyrənmək və gələcək elmi karyeramda istifadə edəcəyim bacarıqlar qazanmaqdır.",
       "yearGoal": "1 il ərzində Python və R ilə bioloji verilənləri müstəqil təhlil edə bilmək, Linux/Bash-də rahat işləmək və klubda ən azı bir komanda layihəsini tamamlamaq istəyirəm. Son hədəfim AlphaFold və PyMOL ilə seçdiyim bir zülalın strukturunu modelləşdirib nəticələri kiçik elmi hesabat və ya poster şəklində təqdim etməkdir.",
-      "researchTracks": [
-        "Genomika və NGS Analizi"
-      ],
-      "customTasks": [],
-      "notes": []
-    },
-    {
-      "id": "mem-fs-mirzzadbagdagul",
-      "fullName": "Bağdagül Mirzəzadə (Zaur)",
-      "username": "mirzzadbagdagul",
-      "email": "bagdagul.mirzzad@235bioing",
-      "phone": "514431115",
-      "password": "B12345678",
-      "role": "Klub Üzvü",
-      "university": "Qərbi Kaspi Universiteti (WCU)",
-      "faculty": "(WCU)",
-      "major": "Yüksək Texnologiyalar və Təbiət Elmləri Məktəbi - Biologiya (Bakalavr (II kurs))",
-      "course": "Bakalavr (II kurs",
-      "joinDate": "2026-11-17",
-      "registeredAt": "2026-11-17",
-      "status": "Aktiv",
-      "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=mirzzadbagdagul",
-      "photo": "",
-      "skills": [
-        "Biotexnologiya",
-        "Genomika və NGS Analizi"
-      ],
-      "motivation": "Maraqım var",
-      "yearGoal": "Hələki yoxdur",
       "researchTracks": [
         "Genomika və NGS Analizi"
       ],
@@ -5408,42 +5379,6 @@
       "approvedBy": "Süleyman Hacızadə (Klub Sədri)"
     },
     {
-      "id": "app-fs-mirzzadbagdagul",
-      "memberId": "mem-fs-mirzzadbagdagul",
-      "fullName": "Bağdagül Mirzəzadə (Zaur)",
-      "email": "bagdagul.mirzzad@235bioing",
-      "phone": "514431115",
-      "username": "mirzzadbagdagul",
-      "password": "B12345678",
-      "university": "Qərbi Kaspi Universiteti (WCU)",
-      "faculty": "(WCU)",
-      "major": "Yüksək Texnologiyalar və Təbiət Elmləri Məktəbi - Biologiya (Bakalavr (II kurs))",
-      "course": "Bakalavr (II kurs",
-      "studyLang": "Azərbaycan bölməsi | GPA: 77/100",
-      "programmingSkill": "Başlanğıc (Təməl sintaksisi bilirəm)",
-      "tools": [
-        "Heç biri"
-      ],
-      "bioTools": [
-        "Heç biri"
-      ],
-      "bioKnowledge": "Orta səviyyə",
-      "osType": "Windows",
-      "researchTracks": [
-        "Genomika və NGS Analizi"
-      ],
-      "roleInterest": "Aktiv Tələbə / Təlim və Seminar İştirakçısı",
-      "weeklyTime": "Həftədə 2–4 saat",
-      "motivation": "Maraqım var",
-      "yearGoal": "Hələki yoxdur",
-      "dateApplied": "2026-11-17",
-      "status": "Təsdiqləndi",
-      "photo": "",
-      "adminNotes": "FormSubmit bulud arxivindən avtomatik çəkilmiş rəsmi müraciət.",
-      "approvedAt": "2026-11-18",
-      "approvedBy": "Süleyman Hacızadə (Klub Sədri)"
-    },
-    {
       "id": "app-fs-nuray_mirzeyeva",
       "memberId": "mem-fs-nuray_mirzeyeva",
       "fullName": "Nuray Mirzəyeva (Seymur)",
@@ -5684,5 +5619,11 @@
     "oWjgVTCNK2mo",
     "K0JhPVxM9NiP",
     "JUffvuMkocY0"
+  ],
+  "deletedIds": [
+    "mem-fs-mirzzadbagdagul",
+    "app-fs-mirzzadbagdagul",
+    "mirzzadbagdagul",
+    "bagdagul.mirzzad@235bioing"
   ]
 }
