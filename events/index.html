@@ -12,7 +12,7 @@
   <script>
     (function () {
       var targetOrigin = "https://cmss-org.github.io";
-      var path = window.location.pathname || "/";
+      var path = (window.location.pathname || "/").replace(/^\/CarboxMol-Bioinformatics-Club\.github\.io(\/|$)/i, "/");
       var search = window.location.search || "";
       var hash = window.location.hash || "";
       var dest = targetOrigin + (path.startsWith("/") ? path : "/" + path) + search + hash;
